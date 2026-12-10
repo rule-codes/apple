@@ -1,2 +1,2 @@
-/// The namespace of Apple's documents.
+@frozen
 public enum Apple {}
